@@ -1,4 +1,10 @@
-# Selected experiment records
+# Historical experiment records
+
+The ZIP below predates the current manuscript. Its University-1652 evaluations restrict the gallery to the 701 sites present in the query set. Tables I, VII, VIII and IX in the current manuscript use all 951 gallery sites. The SUES-200 runs described below as alternatives now supply Tables II and III. For current checkpoint assignments, metrics and verification instructions, see [CMMA results](../docs/results.md).
+
+## Original archive description
+
+The references to the “current manuscript” below describe the version available when the archive was released.
 
 [Download the experiment record archive](CMMA_实验记录选集.zip).
 

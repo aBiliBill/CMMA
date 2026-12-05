@@ -20,7 +20,7 @@ def main():
         assert a is None and t.shape==(2,16,1024)
         assert float((t*g[:,None]).sum(-1).abs().max()) < 1e-4
         assert directed_scores(g,t,g,t).shape==(2,2)
-    mask = gallery_valid_mask([1], [1, 2])
+    mask = gallery_valid_mask([1], [1, 2], 'query-locations')
     m = metric_from_score_row([0.4, 0.8], 1, [1, 2], mask)
     assert m['first_positive_rank']==1 and m['AP_trapezoid']==1
     print('PASS: forward, backward, directional scoring and effective-gallery AP')

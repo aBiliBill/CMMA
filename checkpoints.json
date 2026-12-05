@@ -1,0 +1,128 @@
+[
+  {
+    "asset": "university.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "94d427522dff157796df376dacfc713d7d454a85646a7c67a94354ad5a104365",
+    "original_sha256": "b4cd877f04e00002cf8073a93b66ec6c9ebad795625836107a7344ceefb59abd"
+  },
+  {
+    "asset": "university_transfer.pth",
+    "variant": "full",
+    "seed": 1,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "267bc172338c5461846a1670644b1f0b2a9e90f83e92b1f954ba8f21a73e5e8d",
+    "original_sha256": "652288f986e56ecb3ae3fd372c56f439f82ca24ec10173ea7c0e6b61cdab7963"
+  },
+  {
+    "asset": "university_weather.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "5db1b0adc17465025001834a89655b675070646211d2c3f54653648ae93b5557",
+    "original_sha256": "3aca05c5ccae7312c6e3a9172b1c3f1b385c012f3b694268ffa36db80a2f3ef0"
+  },
+  {
+    "asset": "university_global.pth",
+    "variant": "global",
+    "seed": 4,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "6a6099d190d96b7ace1b2e2ee5d2558eae4861c498f8c7542c045065039c44b8",
+    "original_sha256": "649f65ff15633b75195c658ed029a36f3b5ef95b225326fa231aaa17a3614532"
+  },
+  {
+    "asset": "university_mcfa.pth",
+    "variant": "mcfa",
+    "seed": 4,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "4912b811fbca13f10c0265f2375f75c8e4b008119d3bff8cf3a488023ca87aa0",
+    "original_sha256": "cb2b3dcf9449475dccbd7920e31137a2e90378834c6a0fcc642e320ac2520967"
+  },
+  {
+    "asset": "university_clm.pth",
+    "variant": "clm",
+    "seed": 4,
+    "updates": 1577,
+    "bytes": 378689665,
+    "sha256": "a8f714904c110133af05e7d5f4e3da617ad34506ba76cece71a746f2fc93e960",
+    "original_sha256": "d232b8ec691587e328d3ea883ada418b169c5f9177d3010f684d325321a7402e"
+  },
+  {
+    "asset": "sues150.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "4aaed7f4dbbb5f17fc2464474ddca673e5b78304f09b2c797b6d25906cbf1bf3",
+    "original_sha256": "70f229557525ba42a3c34b4d08864856589466ad0b9863fc07f88136f8000249"
+  },
+  {
+    "asset": "sues150_transfer.pth",
+    "variant": "full",
+    "seed": 1,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "5883b3e40f06df62d86e742ec2b2bcef47d16a72fa711767f173e0b06217f20a",
+    "original_sha256": "d6c6e986d320ca03a408fe0993f55462041ae33827e2edc8c9308709498dfb1b"
+  },
+  {
+    "asset": "sues200.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "8697c356c2b37cb66ce1193e50a09914251505dbf373a8188ce77defc398deb2",
+    "original_sha256": "b7849e01bcfe3f2bc25411378b93765a90bf9e808c957a382ab92dd54fec1be6"
+  },
+  {
+    "asset": "sues200_transfer.pth",
+    "variant": "full",
+    "seed": 1,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "c3b6bf97b35ae8f7de2c90cbbc8b8ed3e3f2eb9fcb180b342c972facff825ad4",
+    "original_sha256": "d17afd87b63b7d845e9433b19a9bc9078ae34fc8488a55a11d5532f0a4c64635"
+  },
+  {
+    "asset": "sues250.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "930c4d9f8951be2bfce26c3bb8f24cac833bf246771b0c70a60ead792a05f1f5",
+    "original_sha256": "f6214389ddf122e6045511a4dfcdf6acdbc3d4c8aec7c80ea43ff438a406b0ad"
+  },
+  {
+    "asset": "sues250_transfer.pth",
+    "variant": "full",
+    "seed": 1,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "ddd9721b5737998b3253eb6daef4bc0944244100db74b97c510715ec469b6660",
+    "original_sha256": "cafc71eb47a1541bceb52fdcc14bc502b49cbd8ec500d60519828babbaea3a71"
+  },
+  {
+    "asset": "sues300.pth",
+    "variant": "full",
+    "seed": 4,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "0099363b945559727cfecde29a0e43bd784e623b4b6ac56c1a42cb701f2a38e1",
+    "original_sha256": "9c4a7ce9cc01c846a9e1cfb9a1983ad05c29d5185c40400ebabeb51b5b49bb26"
+  },
+  {
+    "asset": "sues300_transfer.pth",
+    "variant": "full",
+    "seed": 1,
+    "updates": 249,
+    "bytes": 378689665,
+    "sha256": "e8c17c0df59769d6151340fe8956cc6df308944cc4d9cf7e16d658daad8b2d8e",
+    "original_sha256": "5e602bd7e94db5d4c239d79ea556682e1b250b2a44a93dc7a28a19c58609e6f0"
+  }
+]

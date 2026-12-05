@@ -6,6 +6,15 @@ from tqdm import tqdm
 from torch.utils.data import Dataset
 from albumentations.pytorch import ToTensorV2
 
+
+def read_rgb(path):
+    """Decode image bytes so that Unicode paths also work on Windows."""
+    image = cv2.imdecode(np.fromfile(path, dtype=np.uint8), cv2.IMREAD_COLOR)
+    if image is None:
+        raise ValueError(f"Cannot read {path}")
+    return cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+
+
 def get_data(path):
     data = {}
     for root, dirs, files in os.walk(path, topdown=False):
@@ -63,11 +72,8 @@ class U1652DatasetTrain(Dataset):
         idx, label, query_img_path, gallery_img_path = self.samples[index]
 
         # for query there is only one file in folder
-        query_img = cv2.imread(query_img_path)
-        query_img = cv2.cvtColor(query_img, cv2.COLOR_BGR2RGB)
-
-        gallery_img = cv2.imread(gallery_img_path)
-        gallery_img = cv2.cvtColor(gallery_img, cv2.COLOR_BGR2RGB)
+        query_img = read_rgb(query_img_path)
+        gallery_img = read_rgb(gallery_img_path)
 
         if np.random.random() < self.prob_flip:
             query_img = cv2.flip(query_img, 1)
@@ -162,23 +168,14 @@ class U1652DatasetTrain(Dataset):
 
 def get_transforms(img_size,
                    mean=[0.485, 0.456, 0.406],
-                   std=[0.229, 0.224, 0.225]):
-    # weather_id = 0
-    # print(weather_id)
+                   std=[0.229, 0.224, 0.225], *, weather=False):
     val_transforms = A.Compose([A.Resize(img_size[0], img_size[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
-
-                                # Multi-weather U1652 settings.
-                                # iaa_weather_list[weather_id],
-
                                 A.Normalize(mean, std),
                                 ToTensorV2(),
                                 ])
 
     train_sat_transforms = A.Compose([A.ImageCompression(quality_lower=90, quality_upper=100, p=0.5),
                                       A.Resize(img_size[0], img_size[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
-
-                                      # Multi-weather U1652 settings.
-                                      # A.OneOf(iaa_weather_list, p=1.0),
 
                                       A.ColorJitter(brightness=0.15, contrast=0.3, saturation=0.3, hue=0.3,
                                                     always_apply=False, p=0.5),
@@ -204,9 +201,6 @@ def get_transforms(img_size,
     train_drone_transforms = A.Compose([A.ImageCompression(quality_lower=90, quality_upper=100, p=0.5),
                                         A.Resize(img_size[0], img_size[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
 
-                                        # Multi-weather U1652 settings.
-                                        # A.OneOf(iaa_weather_list, p=1.0),
-
                                         A.ColorJitter(brightness=0.15, contrast=0.7, saturation=0.3, hue=0.3,
                                                       always_apply=False, p=0.5),
                                         A.OneOf([
@@ -227,5 +221,8 @@ def get_transforms(img_size,
                                         ToTensorV2(),
                                         ])
 
+    if weather:
+        from weather import training_effect
+        train_drone_transforms.transforms.insert(2, training_effect())  # after resize
     return val_transforms, train_sat_transforms, train_drone_transforms
 

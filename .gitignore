@@ -96,3 +96,18 @@ predictions*.txt
 *.blg
 *.doc
 *.docx
+
+# Curated measurements and plots
+!/results/
+/results/*
+!/results/verify.py
+!/results/checkpoints.csv
+!/results/latency.csv
+!/results/metrics.csv
+!/results/per_query.npz
+!/results/site_0027.json
+!/results/training_steps.csv.gz
+!/figures/responses.npz
+!/figures/top5.csv
+!/figures/ap.csv
+!/figures/fig4.svg

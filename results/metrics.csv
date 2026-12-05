@@ -1,0 +1,104 @@
+row_id,paper,checkpoint,evaluation,condition,scoring,mean_of,d2s_r1,d2s_ap,s2d_r1,s2d_ap,mean_ap
+cmma_uni_all_global,Fig4a IX_C,university.pth,university_full,all,global,,93.35886936996434,94.4968702502256,95.00713266761768,92.11106805781763,93.30396915402162
+cmma_uni_all_raw_pooled,Fig4a,university.pth,university_full,all,raw_pooled,,93.49095231805575,94.67101507532021,95.14978601997147,92.16988480382872,93.42044993957447
+cmma_uni_all_residual_pooled,Fig4a,university.pth,university_full,all,residual_pooled,,91.93501518953903,93.30552583314746,94.15121255349501,87.98704539486273,90.6462856140051
+cmma_uni_all_raw_maxsim,Fig4a,university.pth,university_full,all,raw_maxsim,,95.00990622110686,95.89396783491125,97.00427960057061,93.76261558157005,94.82829170824064
+cmma_uni_all_residual_maxsim,Fig4a I VIII IX_D,university.pth,university_full,all,residual_maxsim,,95.58050455686171,96.36142201233625,97.57489300998573,94.57437474846078,95.46789838039851
+cmma_sues_150_global,Fig4b_component,university.pth,sues,150,global,,78.025,81.60634903841422,87.5,78.32108174011158,79.9637153892629
+cmma_sues_150_raw_pooled,Fig4b_component,university.pth,sues,150,raw_pooled,,77.9,81.5434014138959,82.5,76.6261828844389,79.0847921491674
+cmma_sues_150_residual_pooled,Fig4b_component,university.pth,sues,150,residual_pooled,,76.925,80.96459249594334,78.75,69.55283147777078,75.25871198685707
+cmma_sues_150_raw_maxsim,Fig4b_component,university.pth,sues,150,raw_maxsim,,81.525,84.78870654672109,90.0,82.5017478528143,83.6452271997677
+cmma_sues_150_residual_maxsim,Fig4b_component,university.pth,sues,150,residual_maxsim,,84.7,87.40830665592398,93.75,85.17136469779739,86.28983567686069
+cmma_sues_200_global,Fig4b_component,university.pth,sues,200,global,,87.875,89.91661506268622,88.75,85.8385793438787,87.87759720328246
+cmma_sues_200_raw_pooled,Fig4b_component,university.pth,sues,200,raw_pooled,,86.425,88.93151834146875,93.75,86.62759414862388,87.77955624504631
+cmma_sues_200_residual_pooled,Fig4b_component,university.pth,sues,200,residual_pooled,,87.425,89.66373267867739,91.25,79.99838871180054,84.83106069523896
+cmma_sues_200_raw_maxsim,Fig4b_component,university.pth,sues,200,raw_maxsim,,90.8,92.46918697081217,91.25,89.43703511616651,90.95311104348934
+cmma_sues_200_residual_maxsim,Fig4b_component,university.pth,sues,200,residual_maxsim,,92.72500000000001,94.02941202894324,92.5,91.12793110975812,92.57867156935069
+cmma_sues_250_global,Fig4b_component,university.pth,sues,250,global,,91.0,92.54207030162992,95.0,91.06208789344174,91.80207909753582
+cmma_sues_250_raw_pooled,Fig4b_component,university.pth,sues,250,raw_pooled,,91.14999999999999,92.72301637827444,96.25,92.10151957080633,92.41226797454038
+cmma_sues_250_residual_pooled,Fig4b_component,university.pth,sues,250,residual_pooled,,90.64999999999999,92.34276875901867,92.5,85.1996512830351,88.77121002102689
+cmma_sues_250_raw_maxsim,Fig4b_component,university.pth,sues,250,raw_maxsim,,93.7,94.85371564199684,95.0,93.67983537332053,94.26677550765868
+cmma_sues_250_residual_maxsim,Fig4b_component,university.pth,sues,250,residual_maxsim,,95.525,96.35414768034248,93.75,94.50203713249644,95.42809240641947
+cmma_sues_300_global,Fig4b_component,university.pth,sues,300,global,,93.22500000000001,94.37742569930055,95.0,93.16086805794683,93.76914687862369
+cmma_sues_300_raw_pooled,Fig4b_component,university.pth,sues,300,raw_pooled,,93.325,94.56399662837154,95.0,93.95399071709599,94.25899367273377
+cmma_sues_300_residual_pooled,Fig4b_component,university.pth,sues,300,residual_pooled,,92.425,93.87852678571423,95.0,88.67474727993377,91.276637032824
+cmma_sues_300_raw_maxsim,Fig4b_component,university.pth,sues,300,raw_maxsim,,95.5,96.34804112554109,95.0,94.89908804996597,95.62356458775352
+cmma_sues_300_residual_maxsim,Fig4b_component,university.pth,sues,300,residual_maxsim,,96.7,97.41479166666662,96.25,95.88187042658596,96.64833104662628
+cmma_sues_mean_global,Fig4b,university.pth,sues,mean,global,cmma_sues_150_global cmma_sues_200_global cmma_sues_250_global cmma_sues_300_global,87.53125,89.61061502550773,91.5625,87.09565425884472,88.35313464217623
+cmma_sues_mean_raw_pooled,Fig4b,university.pth,sues,mean,raw_pooled,cmma_sues_150_raw_pooled cmma_sues_200_raw_pooled cmma_sues_250_raw_pooled cmma_sues_300_raw_pooled,87.19999999999999,89.44048319050265,91.875,87.32732183024129,88.38390251037197
+cmma_sues_mean_residual_pooled,Fig4b,university.pth,sues,mean,residual_pooled,cmma_sues_150_residual_pooled cmma_sues_200_residual_pooled cmma_sues_250_residual_pooled cmma_sues_300_residual_pooled,86.85625,89.21240517983841,89.375,80.85640468813506,85.03440493398674
+cmma_sues_mean_raw_maxsim,Fig4b,university.pth,sues,mean,raw_maxsim,cmma_sues_150_raw_maxsim cmma_sues_200_raw_maxsim cmma_sues_250_raw_maxsim cmma_sues_300_raw_maxsim,90.38125,92.1149125712678,92.8125,90.12942659806683,91.12216958466732
+cmma_sues_mean_residual_maxsim,Fig4b,university.pth,sues,mean,residual_maxsim,cmma_sues_150_residual_maxsim cmma_sues_200_residual_maxsim cmma_sues_250_residual_maxsim cmma_sues_300_residual_maxsim,92.41250000000001,93.80166450796906,94.0625,91.67080084165947,92.73623267481426
+mcfa_uni_all_global,no_ranking_control VIII IX_A,university_mcfa.pth,university_full,all,global,,93.76040153216219,94.812979511557,96.29101283880172,92.40191673493382,93.6074481232454
+mcfa_uni_all_raw_pooled,no_ranking_control,university_mcfa.pth,university_full,all,raw_pooled,,93.55963545106327,94.72369369993257,96.43366619115548,92.63189835423088,93.67779602708173
+mcfa_uni_all_residual_pooled,no_ranking_control,university_mcfa.pth,university_full,all,residual_pooled,,93.96380927222296,94.98325704583196,96.00570613409415,92.5925794306103,93.78791823822112
+mcfa_uni_all_raw_maxsim,no_ranking_control,university_mcfa.pth,university_full,all,raw_maxsim,,94.5423325848633,95.49439530831144,97.00427960057061,93.63068081313472,94.56253806072309
+mcfa_uni_all_residual_maxsim,no_ranking_control IX_B,university_mcfa.pth,university_full,all,residual_maxsim,,94.73781534803857,95.65647015989141,96.86162624821684,93.88459023455708,94.77053019722425
+mcfa_sues_150_global,no_ranking_control,university_mcfa.pth,sues,150,global,,76.95,80.75100680593165,91.25,83.18755767559134,81.96928224076149
+mcfa_sues_150_raw_pooled,no_ranking_control,university_mcfa.pth,sues,150,raw_pooled,,75.85,79.75760857386915,87.5,82.80707510878649,81.28234184132782
+mcfa_sues_150_residual_pooled,no_ranking_control,university_mcfa.pth,sues,150,residual_pooled,,78.925,82.35562476590529,91.25,83.95710603782732,83.15636540186631
+mcfa_sues_150_raw_maxsim,no_ranking_control,university_mcfa.pth,sues,150,raw_maxsim,,78.725,82.2801898496907,93.75,85.85139940460202,84.06579462714636
+mcfa_sues_150_residual_maxsim,no_ranking_control,university_mcfa.pth,sues,150,residual_maxsim,,79.95,83.25538550179533,95.0,86.92722698414856,85.09130624297194
+mcfa_sues_200_global,no_ranking_control,university_mcfa.pth,sues,200,global,,87.2,89.50390827874925,96.25,89.5198711089454,89.51188969384732
+mcfa_sues_200_raw_pooled,no_ranking_control,university_mcfa.pth,sues,200,raw_pooled,,86.4,88.94333119413629,97.5,89.91758323822336,89.43045721617983
+mcfa_sues_200_residual_pooled,no_ranking_control,university_mcfa.pth,sues,200,residual_pooled,,87.85,90.04189794741774,96.25,90.22668417430764,90.1342910608627
+mcfa_sues_200_raw_maxsim,no_ranking_control,university_mcfa.pth,sues,200,raw_maxsim,,89.275,91.19978543575174,97.5,91.77647183901794,91.48812863738485
+mcfa_sues_200_residual_maxsim,no_ranking_control,university_mcfa.pth,sues,200,residual_maxsim,,89.8,91.61830249617671,97.5,92.53308517071304,92.07569383344487
+mcfa_sues_250_global,no_ranking_control,university_mcfa.pth,sues,250,global,,92.825,94.23973961163095,96.25,94.04212755765478,94.14093358464287
+mcfa_sues_250_raw_pooled,no_ranking_control,university_mcfa.pth,sues,250,raw_pooled,,92.2,93.80378364690851,97.5,94.41635126963608,94.1100674582723
+mcfa_sues_250_residual_pooled,no_ranking_control,university_mcfa.pth,sues,250,residual_pooled,,93.05,94.4618659343107,96.25,94.17912185505656,94.32049389468364
+mcfa_sues_250_raw_maxsim,no_ranking_control,university_mcfa.pth,sues,250,raw_maxsim,,94.35,95.49331129450607,97.5,95.20409288936384,95.34870209193495
+mcfa_sues_250_residual_maxsim,no_ranking_control,university_mcfa.pth,sues,250,residual_maxsim,,95.15,96.11774703237931,97.5,95.46419461675733,95.79097082456832
+mcfa_sues_300_global,no_ranking_control,university_mcfa.pth,sues,300,global,,94.75,95.813079594017,97.5,95.68497901987263,95.7490293069448
+mcfa_sues_300_raw_pooled,no_ranking_control,university_mcfa.pth,sues,300,raw_pooled,,95.39999999999999,96.29991071428562,96.25,95.59573540196686,95.94782305812623
+mcfa_sues_300_residual_pooled,no_ranking_control,university_mcfa.pth,sues,300,residual_pooled,,95.025,96.05681051587295,97.5,95.7835535378267,95.92018202684983
+mcfa_sues_300_raw_maxsim,no_ranking_control,university_mcfa.pth,sues,300,raw_maxsim,,96.39999999999999,97.1256646825396,97.5,96.36698468114855,96.74632468184407
+mcfa_sues_300_residual_maxsim,no_ranking_control,university_mcfa.pth,sues,300,residual_maxsim,,97.05,97.62166215728708,98.75,96.71482896754495,97.16824556241602
+mcfa_sues_mean_global,no_ranking_control,university_mcfa.pth,sues,mean,global,mcfa_sues_150_global mcfa_sues_200_global mcfa_sues_250_global mcfa_sues_300_global,87.93125,90.0769335725822,95.3125,90.60863384051603,90.34278370654911
+mcfa_sues_mean_raw_pooled,no_ranking_control,university_mcfa.pth,sues,mean,raw_pooled,mcfa_sues_150_raw_pooled mcfa_sues_200_raw_pooled mcfa_sues_250_raw_pooled mcfa_sues_300_raw_pooled,87.46249999999999,89.70115853229989,94.6875,90.6841862546532,90.19267239347654
+mcfa_sues_mean_residual_pooled,no_ranking_control,university_mcfa.pth,sues,mean,residual_pooled,mcfa_sues_150_residual_pooled mcfa_sues_200_residual_pooled mcfa_sues_250_residual_pooled mcfa_sues_300_residual_pooled,88.7125,90.72904979087667,95.3125,91.03661640125456,90.88283309606561
+mcfa_sues_mean_raw_maxsim,no_ranking_control,university_mcfa.pth,sues,mean,raw_maxsim,mcfa_sues_150_raw_maxsim mcfa_sues_200_raw_maxsim mcfa_sues_250_raw_maxsim mcfa_sues_300_raw_maxsim,89.6875,91.52473781562203,96.5625,92.29973720353308,91.91223750957755
+mcfa_sues_mean_residual_maxsim,no_ranking_control,university_mcfa.pth,sues,mean,residual_maxsim,mcfa_sues_150_residual_maxsim mcfa_sues_200_residual_maxsim mcfa_sues_250_residual_maxsim mcfa_sues_300_residual_maxsim,90.4875,92.1532742969096,97.1875,92.90983393479095,92.53155411585027
+base_ablation,VIII,university_global.pth,university_full,all,global,,92.87280412098798,94.0262721769419,94.15121255349501,90.86814476105887,92.44720846900039
+clm_ablation,VIII,university_clm.pth,university_full,all,residual_maxsim,,94.80121516312245,95.66704518131168,96.57631954350927,93.90748284395404,94.78726401263286
+sues_150,II III,sues150.pth,sues,150,residual_maxsim,,98.125,98.52945833333334,100.0,97.3172040180563,97.92333117569481
+uni_to_sues_150,V VI,university_transfer.pth,sues,150,residual_maxsim,,84.025,86.45121921113888,96.25,87.35685950964695,86.90403936039291
+sues_150_to_uni,VII_component,sues150_transfer.pth,university_full,all,residual_maxsim,,65.88033284902919,69.54467108995954,91.2981455064194,67.43499485456181,68.48983297226067
+sues_200,II III,sues200.pth,sues,200,residual_maxsim,,99.47500000000001,99.59208333333333,100.0,98.3778743067252,98.98497882002927
+uni_to_sues_200,V VI,university_transfer.pth,sues,200,residual_maxsim,,91.125,92.62032816516266,97.5,93.3535538222726,92.98694099371764
+sues_200_to_uni,VII_component,sues200_transfer.pth,university_full,all,residual_maxsim,,73.3932109364681,76.61268639740078,93.29529243937232,73.41359019763347,75.01313829751712
+sues_250,II III,sues250.pth,sues,250,residual_maxsim,,99.35000000000001,99.50416666666666,100.0,99.53965322598299,99.52190994632483
+uni_to_sues_250,V VI,university_transfer.pth,sues,250,residual_maxsim,,95.275,96.04605399679654,98.75,95.51819824184363,95.78212611932008
+sues_250_to_uni,VII_component,sues250_transfer.pth,university_full,all,residual_maxsim,,75.25293884559503,78.29615161128235,94.29386590584879,75.86464852150654,77.08040006639445
+sues_300,II III,sues300.pth,sues,300,residual_maxsim,,99.95,99.9625,100.0,99.66882873224448,99.81566436612223
+uni_to_sues_300,V VI,university_transfer.pth,sues,300,residual_maxsim,,96.775,97.29415561868686,100.0,96.99750108097476,97.14582834983081
+sues_300_to_uni,VII_component,sues300_transfer.pth,university_full,all,residual_maxsim,,80.25888257825915,82.91781984094175,93.15263908701854,77.79889864536258,80.35835924315217
+sues_to_uni_mean,VII,,university_full,all,residual_maxsim,sues_150_to_uni sues_200_to_uni sues_250_to_uni sues_300_to_uni,73.69634130233786,76.84283223489611,93.00998573466477,73.62803305476609,75.23543264483109
+weather_normal_residual_maxsim,IV,university_weather.pth,university_weather,normal,residual_maxsim,,94.77479857350416,95.69107160093394,98.00285306704708,94.4946660776103,95.09286883927211
+weather_normal_global,weather_control,university_weather.pth,university_weather,normal,global,,92.49240523048474,93.76829863386071,96.57631954350927,92.08527688619942,92.92678776003007
+weather_fog_residual_maxsim,IV,university_weather.pth,university_weather,fog,residual_maxsim,,94.48685774666491,95.47267653059804,97.71754636233952,94.18384865696022,94.82826259377913
+weather_fog_global,weather_control,university_weather.pth,university_weather,fog,global,,92.05124818385947,93.4195699927122,96.14835948644793,91.43579099581252,92.42768049426236
+weather_rain_residual_maxsim,IV,university_weather.pth,university_weather,rain,residual_maxsim,,93.64416853784176,94.74404594612851,97.00427960057061,93.52795671058776,94.13600132835813
+weather_rain_global,weather_control,university_weather.pth,university_weather,rain,global,,90.81495178972393,92.34421628927267,95.72039942938659,90.56264920975872,91.45343274951568
+weather_snow_residual_maxsim,IV,university_weather.pth,university_weather,snow,residual_maxsim,,93.46453572843745,94.59726628485573,97.28958630527818,93.1707077848748,93.88398703486527
+weather_snow_global,weather_control,university_weather.pth,university_weather,snow,global,,90.56927750627393,92.15647367659663,96.43366619115548,90.03924775952325,91.09786071805993
+weather_fog_rain_residual_maxsim,IV,university_weather.pth,university_weather,fog_rain,residual_maxsim,,93.68907674019285,94.79358676335198,97.43223965763195,93.30203737875706,94.04781207105452
+weather_fog_rain_global,weather_control,university_weather.pth,university_weather,fog_rain,global,,90.80438515387664,92.35356983946684,95.72039942938659,90.11635905582204,91.23496444764444
+weather_fog_snow_residual_maxsim,IV,university_weather.pth,university_weather,fog_snow,residual_maxsim,,93.03394531765949,94.24741847497987,97.14693295292439,92.57700803177256,93.41221325337622
+weather_fog_snow_global,weather_control,university_weather.pth,university_weather,fog_snow,global,,89.93263769647338,91.63150460416081,96.29101283880172,89.05814706051845,90.34482583233964
+weather_rain_snow_residual_maxsim,IV,university_weather.pth,university_weather,rain_snow,residual_maxsim,,93.21886144498745,94.3814646603565,97.14693295292439,93.00985052478059,93.69565759256855
+weather_rain_snow_global,weather_control,university_weather.pth,university_weather,rain_snow,global,,90.22850350019812,91.85818772675968,95.72039942938659,89.8286740933232,90.84343091004143
+weather_dark_residual_maxsim,IV,university_weather.pth,university_weather,dark,residual_maxsim,,94.06947563069608,95.10381736901448,97.28958630527818,93.64218541605396,94.37300139253422
+weather_dark_global,weather_control,university_weather.pth,university_weather,dark,global,,91.38290846651698,92.84633290209298,96.29101283880172,90.68663633350884,91.76648461780091
+weather_overexposure_residual_maxsim,IV,university_weather.pth,university_weather,overexposure,residual_maxsim,,86.21318187821953,88.42698516792714,95.29243937232525,85.76488798464146,87.0959365762843
+weather_overexposure_global,weather_control,university_weather.pth,university_weather,overexposure,global,,80.52569013340378,83.56956288041852,92.58202567760343,79.79741162385703,81.68348725213778
+weather_wind_residual_maxsim,IV,university_weather.pth,university_weather,wind,residual_maxsim,,93.97173424910844,95.00300607851477,97.00427960057061,93.41554784685043,94.2092769626826
+weather_wind_global,weather_control,university_weather.pth,university_weather,wind,global,,91.1398758420288,92.61999269371434,96.14835948644793,90.37573401007178,91.49786335189306
+weather_perturbed_mean_residual_maxsim,weather_summary,university_weather.pth,university_weather,perturbed_mean,residual_maxsim,weather_fog_residual_maxsim weather_rain_residual_maxsim weather_snow_residual_maxsim weather_fog_rain_residual_maxsim weather_fog_snow_residual_maxsim weather_rain_snow_residual_maxsim weather_dark_residual_maxsim weather_overexposure_residual_maxsim weather_wind_residual_maxsim,92.86575969708977,94.08558525285856,97.03598034553812,92.51044781503099,93.29801653394478
+weather_perturbed_mean_global,weather_summary,university_weather.pth,university_weather,perturbed_mean,global,weather_fog_global weather_rain_global weather_snow_global weather_fog_rain_global weather_fog_snow_global weather_rain_snow_global weather_dark_global weather_overexposure_global weather_wind_global,89.71660869692833,91.42215673391051,95.67284831193533,89.10007223802177,90.26111448596615
+top10,shortlist,university.pth,university_full,all,rerank_10,,95.5329546955488,96.28225380443114,96.71897289586305,92.18485038859392,94.23355209651253
+top20,shortlist,university.pth,university_full,all,rerank_20,,95.59107119270902,96.35645129870987,97.00427960057061,92.30788609302836,94.33216869586911
+top50,shortlist,university.pth,university_full,all,rerank_50,,95.59371285167086,96.36816387190159,97.28958630527818,92.86111552612594,94.61463969901376
+top100,shortlist,university.pth,university_full,all,rerank_100,,95.59635451063268,96.37196223829127,97.57489300998573,93.75035415519818,95.06115819674473
+top200,shortlist,university.pth,university_full,all,rerank_200,,95.59635451063268,96.37351829486549,97.57489300998573,94.21024516900249,95.29188173193398
+top500,shortlist,university.pth,university_full,all,rerank_500,,95.59635451063268,96.37375138502715,97.57489300998573,94.46505083287875,95.41940110895294

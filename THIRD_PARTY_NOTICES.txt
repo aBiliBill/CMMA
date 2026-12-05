@@ -11,8 +11,8 @@ Sample4Geo and supplied project implementation
   The supplied Apache-2.0 license is retained in LICENSE-project.txt.
 
 Release preparation
-  Core method files are retained from the existing CMMA source supplement.
-  Local pretrained loading, checkpoint I/O and command-line evaluation were
-  added for this distribution. Training entry-point changes add input checks
-  and persistence; they do not add an SSC objective or change the method loss.
-  License texts are retained without substituting a new project license.
+  This revision extends the CMMA source supplement with ablation training,
+  synthetic weather, checkpoint loading, explicit gallery selection, retrieval
+  controls, records, figure scripts and tests. See docs/weather.md for the
+  weather protocol and sources. Dependencies retain their own licenses.
+  Dataset images and external initialization files are obtained separately.

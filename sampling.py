@@ -61,6 +61,7 @@ class ExtraDroneSampler:
     def sample(self, ids, labels, batch_index):
         """Call inside isolated_aux_rng; returns real distinct training images."""
         import cv2
+        from data import read_rgb
         size = len(ids)
         if size != self.batch_size or len(set(ids)) != size:
             raise ValueError('The main batch must be full and have unique location IDs')
@@ -82,10 +83,7 @@ class ExtraDroneSampler:
             if not candidates:
                 raise ValueError('Every selected training location needs a second distinct drone image')
             selected = random.choice(candidates)
-            image = cv2.imread(str(selected))
-            if image is None:
-                raise FileNotFoundError(selected)
-            image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+            image = read_rgb(selected)
             if np.random.random() < self.dataset.prob_flip:
                 image = cv2.flip(image, 1)
             if self.dataset.transforms_gallery is not None:

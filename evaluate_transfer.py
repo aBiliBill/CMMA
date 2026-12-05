@@ -4,10 +4,8 @@ import json
 import math
 from pathlib import Path
 
-import torch
-
 from checkpoints import load_checkpoint
-from evaluate import evaluate
+from evaluate import add_evaluation_options, evaluate, evaluation_options
 
 
 HEIGHTS = (150, 200, 250, 300)
@@ -17,11 +15,10 @@ DIRECTIONS = {
 }
 
 
-def evaluate_both(net, test_directory, *, batch_size=16, amp=False):
+def evaluate_both(net, test_directory, **options):
     """Recompute each direction; local matching is directional, not a transpose."""
     base = Path(test_directory)
-    results = {direction: evaluate(net, base / query, base / gallery,
-                                   batch_size=batch_size, amp=amp)
+    results = {direction: evaluate(net, base / query, base / gallery, **options)
                for direction, (query, gallery) in DIRECTIONS.items()}
     for metrics in results.values():
         for metric in ('R@1', 'AP'):
@@ -58,23 +55,12 @@ def build_parser():
     university.add_argument('--sues-test', required=True, help='SUES-200/Testing directory containing all four heights')
     university.add_argument('--checkpoint', required=True, help='Final public-format University-trained model')
     for command in (sues, university):
-        command.add_argument('--device', choices=('cpu', 'cuda'),
-                             default='cuda' if torch.cuda.is_available() else 'cpu')
-        command.add_argument('--precision', choices=('fp32', 'amp'), default=None,
-                             help='Feature precision; default AMP on CUDA, FP32 on CPU. Scores use FP32.')
-        command.add_argument('--batch-size', type=int, default=16)
+        add_evaluation_options(command)
     return parser
 
 
 def run(args):
-    precision = args.precision or ('amp' if args.device == 'cuda' else 'fp32')
-    if args.batch_size < 1:
-        raise ValueError('batch_size must be positive')
-    if args.device == 'cuda' and not torch.cuda.is_available():
-        raise ValueError('CUDA was requested but is unavailable')
-    if precision == 'amp' and args.device != 'cuda':
-        raise ValueError('AMP requires --device cuda; use --precision fp32 on CPU')
-    amp = precision == 'amp'
+    options = evaluation_options(args)
     if args.transfer == 'sues-to-university':
         checkpoints = [Path(getattr(args, f'checkpoint_{height}')).resolve() for height in HEIGHTS]
         if len(set(checkpoints)) != len(HEIGHTS):
@@ -92,21 +78,20 @@ def run(args):
                 if not (base / role).is_dir():
                     raise FileNotFoundError(base / role)
 
-    torch.backends.cuda.matmul.allow_tf32 = False
     output = {
         'transfer': args.transfer, 'target_training': False,
-        'feature_precision': precision, 'score_precision': 'fp32',
-        'AP_definition': 'original trapezoidal', 'gallery_policy': 'query_locations',
+        'feature_precision': 'amp' if options['amp'] else 'fp32', 'score_precision': 'fp32',
+        'AP_definition': 'original trapezoidal', 'gallery_policy': args.gallery_policy,
+        'scoring': args.scoring, 'top_k': args.top_k,
         'per_height': [],
     }
-    options = dict(batch_size=args.batch_size, amp=amp)
     if args.transfer == 'sues-to-university':
         for height, checkpoint, base in zip(HEIGHTS, checkpoints, bases):
             net = load_checkpoint(checkpoint, args.device)
             metrics = evaluate_both(net, base, **options)
             output['per_height'].append({'source_height_m': height, **metrics})
             del net
-        output['aggregation'] = 'arithmetic mean of four independent source-model metrics; no ensemble'
+        output['aggregation'] = 'arithmetic mean of four independent source-model metrics'
         output['mean'] = mean_metrics(output['per_height'])
     else:
         net = load_checkpoint(checkpoints[0], args.device)
